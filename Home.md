@@ -1,6 +1,6 @@
 # Langley Python Training Agenda
 
-## **Day 1: Fundamentals of Python**
+__Day 1: Fundamentals of Python__
 * 08:45-09:00 [General Remarks](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/01_General_Remarks/GeneralRemarks.pdf) (Brent)
 * 09:00-09:45 [Introduction to Python](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/02_Intro_Python/Intro_Python.ipynb) (Brent)
 * 09:45:10:00 **Break**
@@ -13,7 +13,7 @@
 * 15:15-16:00 [Modules](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/08_Modules/Modules.ipynb) (Brent)
 * 16:00-17:00 [The datetime Module](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/14_Datetime/Datetime.ipynb) (Jules)
 
-## **Day 2: Data Manipulations**
+__Day 2: Data Manipulations__
 * 08:45-10:00 [File I/O](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/09_File_IO/File_IO.ipynb) (Carlos)
 * 10:00-10:15 **Break**
 * 10:15-11:00 [Exception Handling](http://github.com/JulesKouatchou/LRC_Fall16/blob/master/10_Exception_Handling/Exception_Handling.ipynb) (Carlos)
